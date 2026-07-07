@@ -1,0 +1,30 @@
+baseURL = "https://zhangfeng-888.github.io/fengfeng-blog/"
+languageCode = "zh-cn"
+title = "峰峰的博客"
+theme = "ananke"
+paginate = 10
+
+[params]
+  author = "zhangfeng-888"
+  description = "记录技术与生活"
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    name = "标签"
+    url = "/tags/"
+    weight = 3
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
